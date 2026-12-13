@@ -1,0 +1,78 @@
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightskyblue;
+    color: rgb(95, 32, 32);
+    text-align: center;
+    
+
+}
+
+.karte{
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: beige;
+    padding: 20px;
+    border-radius: 30px;
+
+}
+
+
+ 
+
+ h1{
+    font-size: 36px;  
+}
+
+header p{
+    font-size: 20px;
+}
+
+header{
+    color: black;
+    background-color: goldenrod;
+    border-radius: 20px;
+    padding: 3px;
+    
+}
+
+
+
+footer{
+    font-size: 14px;
+    border-top: solid 3px black;
+    margin: 20px;
+}
+
+#faehigkeiten h2{
+    margin: 15px 20px;
+}
+
+
+
+label{
+    width: 120px;
+    text-align: left;
+         
+}
+
+meter{
+    flex: 1;
+
+}
+
+.skill{
+    display: flex;
+    gap: 20px;
+
+
+    align-items: center;
+    
+    
+    
+
+}
